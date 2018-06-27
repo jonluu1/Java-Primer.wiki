@@ -1,3 +1,3 @@
-Welcome to the Java-Primer wiki!
+#Welcome to the Java Primer!
 
-[Link](https://goo.gl/forms/7o9AYlRYGYl8FwJh2)
+Resources for class will be posted here.
