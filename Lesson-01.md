@@ -54,6 +54,6 @@ A part of a program that contains information about the program but has no effec
 ### string
 A sequence of character; the primary data type for text
 ### newline
-A special character signifying the end of a line of text. Also know as line ending, end of line (EOL), or line break
+A special character signifying the end of a line of text. Also known as line ending, end of line (EOL), or line break
 ### escape sequence
 A sequence of code that represents a special character when used inside a string
