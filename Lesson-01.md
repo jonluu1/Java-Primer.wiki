@@ -41,9 +41,9 @@ The output of the compiler, after translating the program
 Another name for object code that is ready to run on specific hardware
 ### byte code
 A special kind of object code used for Java programs. Byte code is similar to a low-level language, but it is portable like a high-level language
-### statment
+### statement
 Part of a program that specifies one step of an algorithm
-### print statment
+### print statement
 A statement that cause output to be displayed on the screen
 ### method
 A named sequence of statements
