@@ -1,5 +1,12 @@
 # Lesson 01 - Hello, World!
 
+# Github
+[Submit your github link here](https://goo.gl/forms/7o9AYlRYGYl8FwJh2)
+
+# Lab 01 Resources
+[Text to ASCII](http://patorjk.com/software/taag/#p=display&f=Graffiti&t=Type%20Something%20)
+[Photos to ASCII](https://www.ascii-art-generator.org/)
+
 # Vocabulary
 ### problem solving
 The process of formulating a problem finding a solution, and expressing the solution
