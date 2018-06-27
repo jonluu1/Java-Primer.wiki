@@ -28,9 +28,9 @@ A programming language that is designed to be easy for humans to read and write
 ### low-level Language
 A programming language that is designed to be easy for a computer to run. Also called "machine language" or "assembly language"
 ### portable
-The ability of a program to urn on more than one kind of computer
+The ability of a program to run on more than one kind of computer
 ### interpret
-To run a program in a high-level lanugue by translating it one line at a time and immediately executing the correspoding instructions
+To run a program in a high-level language by translating it one line at a time and immediately executing the correspoding instructions
 ### compile
 To translate a program in a high-level language into a low-level language, all at once, in preparation for later excution
 ### source code
