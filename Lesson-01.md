@@ -5,6 +5,7 @@
 
 # Lab 01 Resources
 [Text to ASCII](http://patorjk.com/software/taag/#p=display&f=Graffiti&t=Type%20Something%20)
+
 [Photos to ASCII](https://www.ascii-art-generator.org/)
 
 # Vocabulary
