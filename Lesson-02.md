@@ -31,4 +31,18 @@ The difference between the number we want to represent and the nearest floating-
 To join two values, often strings, end-to-end.
 ### order of operations
 The rules that determine in what order operations are evaluated.
-
+### library
+A collection of packages and classes that are available for use in other programs.
+### import statement
+A statement that allows programs to use classes defined in other packages.
+### magic number
+A number that appears without explanation as part of an expression. It should
+generally be replaced with a constant.
+### constant
+A variable, declared final, whose value cannot be changed.
+### format string
+A string passed to printf to specify the format of the output.
+### format specifier
+A special code that begins with a percent sign and specifies the data type and format of the corresponding value.
+### modulus
+An operator that yields the remainder when one integer is divided by another. In Java, it is denoted with a percent sign; for example, 5 % 2 is 1.
