@@ -1,8 +1,13 @@
 # Overview
 Welcome to Week 4. This week we will be focusing on arrays, a collection of a data type, and objects, a collection of data based upon a set of methods
 
-# Quiz
+# Quizzes
+#### Monday
 [Vocab Quiz](https://goo.gl/forms/rDOdFZ9ySWyO7w8R2)
+#### Wednesday
+[Makeup Quiz]()
+#### Friday
+[Arrays and Object Quiz]()
 
 # Vocab
 ### array
