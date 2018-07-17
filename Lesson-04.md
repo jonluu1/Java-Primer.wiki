@@ -28,3 +28,5 @@ Looping through the elements of an array (or other collection).
 A traversal pattern used to find a particular element of an array.
 ### enhanced for loop
 An alternative syntax for traversing the elements (values) of an array.
+### accumulator 
+A variable used to accumulate results during a traversal.
