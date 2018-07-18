@@ -5,7 +5,7 @@ Welcome to Week 4. This week we will be focusing on arrays, a collection of a da
 #### Monday
 [Vocab Quiz](https://goo.gl/forms/rDOdFZ9ySWyO7w8R2)
 #### Wednesday
-[Makeup Quiz]()
+[Makeup Quiz](https://goo.gl/forms/vLONWPwlpcgVjUvH3)
 #### Friday
 [Arrays and Object Quiz]()
 
