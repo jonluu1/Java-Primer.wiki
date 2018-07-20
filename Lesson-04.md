@@ -30,3 +30,5 @@ A traversal pattern used to find a particular element of an array.
 An alternative syntax for traversing the elements (values) of an array.
 ### accumulator 
 A variable used to accumulate results during a traversal.
+### overload
+To define more than one method with the same name but different parameters.
